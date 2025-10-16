@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detroit Wash Hub - Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Detroit Wash Hub — Demo Booking</h1>
+    <div class="card">
+      <label>Your name</label>
+      <input id="name" placeholder="John Doe">
+      <label>Phone</label>
+      <input id="phone" placeholder="(313) 555-0123">
+      <label>Service</label>
+      <select id="service">
+        <option value="Express Wash" data-price="30">Express Wash — $30</option>
+        <option value="Deep Clean" data-price="60">Deep Clean — $60</option>
+        <option value="Premium Detail" data-price="100">Premium — $100</option>
+      </select>
+      <label>Address</label>
+      <input id="address" placeholder="123 Main St, Detroit, MI">
+      <label>Location (lat,lng)</label>
+      <input id="location" placeholder="42.3314,-83.0458">
+      <button id="book">Book Now</button>
+    </div>
+
+    <h2>Bookings</h2>
+    <div id="bookings"></div>
+
+    <hr>
+    <p class="muted">API URL can be changed in app.js</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
